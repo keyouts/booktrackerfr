@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Suivi de lecture</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="widget" role="region" aria-labelledby="bookTrackerHeading">
+    <h1 id="bookTrackerHeading">Suivi de lecture</h1>
+
+    <label for="title">Titre</label>
+    <input 
+      type="text" 
+      id="title" 
+      placeholder="ex. La Cloche de détresse" 
+      aria-label="Saisissez le titre du livre"
+    />
+
+    <label for="author">Auteur</label>
+    <input 
+      type="text" 
+      id="author" 
+      placeholder="ex. Sylvia Plath" 
+      aria-label="Saisissez le nom de l’auteur"
+    />
+
+    <label for="progress">Progression</label>
+    <input 
+      type="text" 
+      id="progress" 
+      placeholder="ex. Page 87 sur 234" 
+      aria-label="Saisissez votre progression de lecture"
+    />
+
+    <div class="button-group" role="group" aria-label="Contrôles du suivi de lecture">
+      <button onclick="saveBook()" aria-label="Enregistrer l’entrée du livre">Enregistrer</button>
+      <button onclick="toggleEdit()" aria-label="Activer le mode édition">Mode édition</button>
+      <button onclick="clearInputs()" aria-label="Effacer tous les champs">Effacer les champs</button>
+    </div>
+
+    <div 
+      class="book-list" 
+      id="bookList" 
+      role="list" 
+      aria-label="Liste des livres suivis"
+    ></div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
+
